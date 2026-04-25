@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAIR Max Unisex Salon | Premium Hair Studio – Madhapur, Hyderabad</title>
+<meta name="description" content="Hyderabad's most trusted premium unisex salon. Expert haircuts, colour, and grooming by master stylists. Located in Madhapur. Book your appointment today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blush:#EED6D3;--cocoa:#6B4F4F;--cocoa-dk:#4a3535;--cocoa-lt:#8a6a6a;
+  --cream:#FFF8F0;--dusty:#D8A7B1;--txt:#2B2B2B;--muted:#6b6460;
+  --white:#fff;--gold:#c9a96e;--gold-lt:#e8d5b5;
+  --s1:0 4px 20px rgba(107,79,79,.08);
+  --s2:0 12px 40px rgba(107,79,79,.14);
+  --s3:0 24px 64px rgba(107,79,79,.18);
+  --r:20px;--rs:12px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--txt);overflow-x:hidden;line-height:1.65;}
+img{display:block;width:100%;height:100%;object-fit:cover;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-thumb{background:var(--dusty);border-radius:4px;}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:1000;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;transition:all .5s;}
+nav.sc{background:rgba(255,248,240,.95);backdrop-filter:blur(18px);padding:14px 5%;box-shadow:0 2px 30px rgba(107,79,79,.1);}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;color:#fff;text-decoration:none;transition:color .4s;letter-spacing:.04em;}
+.logo span{color:var(--dusty);}
+nav.sc .logo{color:var(--cocoa);}
+nav.sc .logo span{color:var(--gold);}
+.nav-ul{display:flex;gap:2.2rem;list-style:none;}
+.nav-ul a{text-decoration:none;font-size:.82rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);position:relative;transition:color .3s;}
+nav.sc .nav-ul a{color:var(--muted);}
+.nav-ul a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--gold);transition:width .35s;}
+.nav-ul a:hover::after{width:100%;}
+.nav-cta{background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff;padding:10px 24px;border-radius:50px;font-size:.8rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:all .35s;}
+nav.sc .nav-cta{border-color:var(--cocoa);color:var(--cocoa);}
+.nav-cta:hover{background:#fff;color:var(--cocoa);}
+nav.sc .nav-cta:hover{background:var(--cocoa);color:#fff;}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+.hbg span{display:block;width:24px;height:1.5px;background:#fff;transition:all .35s;}
+nav.sc .hbg span{background:var(--cocoa);}
+
+/* HERO */
+#hero{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1800&q=90') center 30%/cover;transform:scale(1.05);transition:transform 8s ease;}
+#hero.go .hero-bg{transform:scale(1);}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(135deg,rgba(43,20,20,.78),rgba(107,79,79,.52),rgba(43,20,20,.68));}
+.hero-box{position:relative;z-index:2;text-align:center;padding:0 5%;max-width:860px;}
+.h-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);color:var(--gold-lt);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;padding:8px 20px;border-radius:50px;margin-bottom:2rem;animation:fuA .8s .3s both;}
+.h-badge::before{content:'✦';font-size:.6rem;}
+.h-title{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,7rem);font-weight:300;color:#fff;line-height:1.05;animation:fuA .9s .5s both;}
+.h-title em{font-style:italic;color:var(--blush);}
+.h-title .big{display:block;font-size:clamp(3.5rem,9.5vw,8.5rem);font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+.h-sub{font-size:clamp(.95rem,2vw,1.15rem);color:rgba(255,255,255,.75);max-width:520px;margin:1.4rem auto 2.8rem;font-weight:300;animation:fuA .8s .8s both;}
+.h-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;animation:fuA .8s 1s both;}
+.h-rate{position:absolute;right:5%;bottom:18%;background:rgba(255,255,255,.12);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:18px 24px;text-align:center;animation:fuA .8s 1.2s both;}
+.h-rate .rn{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;color:#fff;line-height:1;}
+.h-rate .rs{color:var(--gold);font-size:.85rem;margin:4px 0;}
+.h-rate .rl{font-size:.72rem;color:rgba(255,255,255,.65);letter-spacing:.08em;}
+.h-scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;animation:fuA .8s 1.4s both;}
+.h-scroll span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);}
+.sc-line{width:1px;height:40px;background:linear-gradient(to bottom,rgba(255,255,255,.5),transparent);animation:scP 2s infinite;}
+
+/* BUTTONS */
+.btn-p{background:var(--gold);color:var(--cocoa-dk);padding:16px 36px;border-radius:50px;font-size:.9rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all .35s;box-shadow:0 8px 28px rgba(201,169,110,.4);display:inline-block;}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(201,169,110,.5);background:#d9b980;}
+.btn-s{background:transparent;color:#fff;padding:16px 36px;border-radius:50px;font-size:.9rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1.5px solid rgba(255,255,255,.5);cursor:pointer;transition:all .35s;display:inline-block;}
+.btn-s:hover{background:rgba(255,255,255,.1);transform:translateY(-3px);}
+
+/* SECTION SHARED */
+section{padding:6rem 5%;}
+.s-tag{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cocoa-lt);margin-bottom:1rem;}
+.s-tag::before,.s-tag::after{content:'';display:block;width:28px;height:1px;background:var(--dusty);}
+.s-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:600;line-height:1.1;color:var(--cocoa-dk);}
+.s-title em{font-style:italic;color:var(--cocoa-lt);font-weight:300;}
+.s-sub{font-size:1rem;color:var(--muted);max-width:520px;margin-top:1rem;font-weight:300;}
+
+/* SCROLL REVEAL — starts visible, animates in when ready */
+.sr{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease;}
+.sr.in{opacity:1;transform:none;}
+
+/* TRUST BAR */
+#trust{background:var(--cocoa-dk);padding:0;}
+.trust-row{display:flex;}
+.t-item{flex:1;padding:2.5rem 2rem;text-align:center;border-right:1px solid rgba(255,255,255,.08);transition:background .3s;}
+.t-item:last-child{border-right:none;}
+.t-item:hover{background:rgba(255,255,255,.05);}
+.t-icon{font-size:1.4rem;margin-bottom:10px;display:block;}
+.t-num{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;color:var(--blush);line-height:1;display:block;}
+.t-lbl{font-size:.78rem;color:rgba(255,255,255,.6);letter-spacing:.12em;text-transform:uppercase;margin-top:6px;display:block;}
+
+/* SERVICES */
+#services{background:#fff;}
+.srv-hd{text-align:center;margin-bottom:4rem;}
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;max-width:1200px;margin:0 auto;}
+.srv-card{background:var(--cream);border-radius:var(--r);padding:2.4rem 2rem;position:relative;overflow:hidden;cursor:pointer;transition:all .45s;border:1px solid rgba(107,79,79,.07);}
+.srv-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--blush),var(--dusty));opacity:0;transition:opacity .45s;}
+.srv-card:hover{transform:translateY(-8px);box-shadow:var(--s3);border-color:transparent;}
+.srv-card:hover::before{opacity:.12;}
+.srv-card>*{position:relative;z-index:1;}
+.srv-icon{width:56px;height:56px;background:linear-gradient(135deg,var(--blush),var(--dusty));border-radius:var(--rs);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.4rem;transition:transform .45s;}
+.srv-card:hover .srv-icon{transform:scale(1.1) rotate(-4deg);}
+.srv-name{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--cocoa-dk);margin-bottom:.6rem;}
+.srv-desc{font-size:.9rem;color:var(--muted);line-height:1.7;}
+.srv-price{display:inline-flex;align-items:center;gap:6px;margin-top:1.4rem;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--cocoa);}
+.srv-price::before{content:'from ';color:var(--muted);font-weight:400;font-size:.78rem;}
+
+/* ABOUT */
+#about{background:var(--cream);padding:6rem 5%;}
+.about-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.about-imgs{position:relative;height:540px;}
+.a-main{position:absolute;bottom:0;left:0;width:72%;height:82%;border-radius:var(--r);box-shadow:var(--s3);}
+.a-float{position:absolute;top:0;right:0;width:52%;height:48%;border-radius:var(--r);border:5px solid #fff;box-shadow:var(--s2);}
+.a-badge{position:absolute;bottom:12%;right:0;background:var(--cocoa);color:#fff;border-radius:var(--r);padding:18px 22px;text-align:center;box-shadow:var(--s2);z-index:2;}
+.a-badge-num{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:var(--blush);display:block;line-height:1;}
+.a-badge-txt{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8;}
+.a-feats{margin-top:2.4rem;display:flex;flex-direction:column;gap:1rem;}
+.a-feat{display:flex;gap:1rem;align-items:flex-start;}
+.a-feat-ico{width:40px;height:40px;min-width:40px;background:var(--blush);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem;}
+.a-feat h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:var(--cocoa-dk);}
+.a-feat p{font-size:.88rem;color:var(--muted);}
+
+/* PROCESS */
+#process{background:var(--cocoa-dk);text-align:center;}
+#process .s-title{color:var(--blush);}
+#process .s-tag{color:var(--dusty);}
+#process .s-tag::before,#process .s-tag::after{background:rgba(216,167,177,.4);}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.06);border-radius:var(--r);overflow:hidden;max-width:1100px;margin:0 auto;}
+.p-step{background:var(--cocoa-dk);padding:2.8rem 2rem;position:relative;transition:background .4s;}
+.p-step:hover{background:rgba(255,255,255,.04);}
+.p-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:rgba(238,214,211,.1);position:absolute;top:1rem;right:1.4rem;line-height:1;}
+.p-icon{font-size:2rem;margin-bottom:1rem;}
+.p-ttl{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:var(--blush);margin-bottom:.6rem;}
+.p-desc{font-size:.88rem;color:rgba(255,255,255,.5);line-height:1.7;}
+
+/* GALLERY — simple 3-col grid, .tall spans 2 rows */
+#gallery{background:#fff;}
+.gal-hd{text-align:center;margin-bottom:3rem;}
+.gal-grid{
+  max-width:1200px;margin:0 auto;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  grid-template-rows:280px 280px;
+  gap:12px;
+}
+.g-item{overflow:hidden;border-radius:var(--rs);position:relative;background:var(--blush);}
+.g-item.tall{grid-row:span 2;}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s;}
+.g-item img[src=""]{display:none;}
+.g-item:hover img{transform:scale(1.07);}
+.g-item.g-fallback{
+  background: linear-gradient(135deg, #6B4F4F 0%, #4a3535 100%);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;
+}
+.g-item.g-fallback::before{
+  content:'🧔';font-size:4rem;
+}
+.g-item.g-fallback::after{
+  content:'Beard Grooming';
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.3rem;font-weight:600;
+  color:var(--blush);letter-spacing:.08em;
+}
+.g-item.g-fallback .g-ov{opacity:1;background:transparent;}
+.g-item.g-fallback .g-lbl{display:none;}
+.g-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(74,53,53,.55),transparent 55%);opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:1.2rem;}
+.g-item:hover .g-ov{opacity:1;}
+.g-lbl{color:#fff;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;}
+
+/* TESTIMONIALS */
+#testimonials{background:linear-gradient(135deg,var(--blush) 0%,var(--cream) 55%,var(--dusty) 100%);}
+.testi-hd{text-align:center;margin-bottom:4rem;}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;max-width:1200px;margin:0 auto;}
+.t-card{background:#fff;border-radius:var(--r);padding:2.2rem;box-shadow:var(--s1);transition:all .45s;position:relative;overflow:hidden;border:1px solid rgba(107,79,79,.06);}
+.t-card::after{content:'"';font-family:'Cormorant Garamond',serif;font-size:8rem;font-weight:700;color:var(--blush);position:absolute;top:-1rem;right:1rem;line-height:1;opacity:.4;pointer-events:none;}
+.t-card:hover{transform:translateY(-6px);box-shadow:var(--s2);}
+.t-stars{color:var(--gold);font-size:.9rem;margin-bottom:1rem;letter-spacing:2px;}
+.t-txt{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;color:var(--muted);line-height:1.8;margin-bottom:1.6rem;}
+.t-auth{display:flex;align-items:center;gap:12px;}
+.t-av{width:44px;height:44px;min-width:44px;border-radius:50%;background:linear-gradient(135deg,var(--blush),var(--dusty));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--cocoa-dk);}
+.t-name{font-weight:600;font-size:.95rem;color:var(--cocoa-dk);}
+.t-since{font-size:.78rem;color:var(--muted);}
+
+/* PRICING */
+#pricing{background:var(--cream);}
+.price-hd{text-align:center;margin-bottom:4rem;}
+.p-tabs{display:flex;justify-content:center;gap:.5rem;margin-bottom:3rem;background:#fff;padding:6px;border-radius:50px;width:fit-content;margin-left:auto;margin-right:auto;box-shadow:var(--s1);}
+.p-tab{padding:10px 28px;border-radius:50px;font-size:.85rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:none;background:transparent;color:var(--muted);transition:all .35s;}
+.p-tab.on{background:var(--cocoa);color:#fff;box-shadow:0 4px 16px rgba(107,79,79,.3);}
+.p-body{display:none;max-width:900px;margin:0 auto;}
+.p-body.on{display:block;}
+.p-list{display:flex;flex-direction:column;gap:.8rem;}
+.p-row{background:#fff;border-radius:var(--rs);padding:1.4rem 2rem;display:flex;justify-content:space-between;align-items:center;transition:all .3s;border:1px solid rgba(107,79,79,.06);}
+.p-row:hover{transform:translateX(6px);box-shadow:var(--s1);border-color:var(--blush);}
+.p-rname{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;color:var(--cocoa-dk);}
+.p-rdesc{font-size:.82rem;color:var(--muted);margin-top:2px;}
+.p-rprice{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--cocoa);white-space:nowrap;}
+.p-rprice span{font-size:.9rem;font-weight:400;color:var(--muted);}
+
+/* FAQ */
+#faq{background:#fff;}
+.faq-hd{text-align:center;margin-bottom:4rem;}
+.faq-list{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{border-radius:var(--rs);border:1px solid rgba(107,79,79,.1);overflow:hidden;transition:box-shadow .3s;}
+.faq-item.on{box-shadow:var(--s1);}
+.faq-q{padding:1.4rem 1.8rem;display:flex;justify-content:space-between;align-items:center;cursor:pointer;background:var(--cream);transition:background .3s;}
+.faq-item.on .faq-q{background:var(--blush);}
+.faq-qt{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--cocoa-dk);}
+.faq-ic{width:28px;height:28px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--cocoa);min-width:28px;transition:transform .35s;box-shadow:0 2px 8px rgba(107,79,79,.12);}
+.faq-item.on .faq-ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s,padding .3s;padding:0 1.8rem;font-size:.92rem;color:var(--muted);line-height:1.75;background:#fff;}
+.faq-item.on .faq-a{max-height:300px;padding:1.2rem 1.8rem;}
+
+/* CTA */
+#cta{background:var(--cocoa);text-align:center;padding:7rem 5%;position:relative;overflow:hidden;}
+.cta-c{position:absolute;border-radius:50%;background:rgba(255,255,255,.04);}
+.cta-c1{width:500px;height:500px;top:-200px;left:-150px;}
+.cta-c2{width:400px;height:400px;bottom:-200px;right:-100px;}
+.cta-c3{width:200px;height:200px;top:20%;right:15%;}
+#cta .s-tag{color:var(--dusty);}
+#cta .s-tag::before,#cta .s-tag::after{background:rgba(216,167,177,.4);}
+#cta .s-title{color:#fff;max-width:600px;margin:0 auto 1rem;}
+#cta .s-sub{color:rgba(255,255,255,.6);margin:0 auto 2.8rem;}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.btn-cw{background:#fff;color:var(--cocoa-dk);padding:18px 44px;border-radius:50px;font-size:1rem;font-weight:600;letter-spacing:.06em;text-decoration:none;border:none;cursor:pointer;transition:all .35s;box-shadow:0 8px 30px rgba(0,0,0,.2);}
+.btn-cw:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.25);}
+.btn-cg{background:transparent;color:#fff;padding:18px 44px;border-radius:50px;font-size:1rem;font-weight:500;letter-spacing:.06em;text-decoration:none;border:1.5px solid rgba(255,255,255,.45);cursor:pointer;transition:all .35s;}
+.btn-cg:hover{background:rgba(255,255,255,.1);transform:translateY(-4px);}
+.cta-strip{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;margin-top:3.5rem;padding-top:3rem;border-top:1px solid rgba(255,255,255,.1);}
+.cta-ci{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.7);font-size:.9rem;text-decoration:none;transition:color .3s;}
+.cta-ci:hover{color:var(--blush);}
+
+/* FOOTER */
+footer{background:var(--cocoa-dk);padding:5rem 5% 2rem;color:rgba(255,255,255,.6);}
+.ft-top{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:3rem;padding-bottom:3.5rem;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:2.5rem;}
+.ft-logo{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;text-decoration:none;display:block;margin-bottom:1rem;}
+.ft-logo span{color:var(--dusty);}
+.ft-brand p{font-size:.88rem;line-height:1.75;max-width:280px;}
+.ft-socs{display:flex;gap:10px;margin-top:1.5rem;}
+.ft-soc{width:38px;height:38px;background:rgba(255,255,255,.07);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.9rem;text-decoration:none;color:rgba(255,255,255,.7);transition:all .3s;border:1px solid rgba(255,255,255,.08);}
+.ft-soc:hover{background:var(--dusty);color:#fff;transform:translateY(-3px);}
+.ft-col h4{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--blush);margin-bottom:1.2rem;}
+.ft-links{list-style:none;display:flex;flex-direction:column;gap:.6rem;}
+.ft-links a{color:rgba(255,255,255,.55);text-decoration:none;font-size:.88rem;transition:color .3s,padding-left .3s;}
+.ft-links a:hover{color:var(--blush);padding-left:4px;}
+.ft-ct{display:flex;flex-direction:column;gap:1rem;}
+.ft-ci{display:flex;gap:12px;align-items:flex-start;}
+.ft-ico{font-size:1rem;color:var(--dusty);margin-top:2px;min-width:16px;}
+.ft-ctxt{font-size:.85rem;line-height:1.6;}
+.ft-hrs{margin-top:1rem;}
+.ft-hrs p{font-size:.85rem;color:var(--dusty);margin-bottom:4px;font-weight:500;}
+.ft-hrs span{font-size:.82rem;}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.ft-bot p{font-size:.8rem;}
+.ft-gr{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:8px 16px;font-size:.8rem;text-decoration:none;color:rgba(255,255,255,.7);transition:all .3s;}
+.ft-gr:hover{background:rgba(255,255,255,.1);color:#fff;}
+.ft-grs{color:var(--gold);font-size:.75rem;}
+
+/* FLOAT BTN */
+.float-btn{position:fixed;bottom:2rem;right:2rem;background:var(--cocoa);color:#fff;padding:14px 24px;border-radius:50px;font-size:.85rem;font-weight:600;letter-spacing:.06em;text-decoration:none;box-shadow:0 8px 28px rgba(107,79,79,.4);z-index:900;transition:all .35s;display:flex;align-items:center;gap:8px;}
+.float-btn:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(107,79,79,.5);background:var(--cocoa-dk);}
+.pulse{width:8px;height:8px;background:var(--gold);border-radius:50%;animation:pulseD 1.8s infinite;}
+
+/* MOB MENU */
+.mob-menu{position:fixed;inset:0;background:var(--cocoa-dk);z-index:990;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;transform:translateX(100%);transition:transform .5s cubic-bezier(.16,1,.3,1);}
+.mob-menu.open{transform:none;}
+.mob-menu a{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:400;color:var(--blush);text-decoration:none;transition:color .3s;}
+.mob-menu a:hover{color:#fff;}
+.mob-close{position:absolute;top:1.5rem;right:1.5rem;font-size:1.6rem;color:rgba(255,255,255,.6);background:none;border:none;cursor:pointer;}
+
+/* KEYFRAMES */
+@keyframes fuA{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:none;}}
+@keyframes scP{0%,100%{opacity:.5;}50%{opacity:1;}}
+@keyframes pulseD{0%,100%{transform:scale(1);opacity:1;}50%{transform:scale(1.5);opacity:.6;}}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .srv-grid{grid-template-columns:repeat(2,1fr);}
+  .testi-grid{grid-template-columns:repeat(2,1fr);}
+  .proc-grid{grid-template-columns:repeat(2,1fr);}
+  .about-inner{grid-template-columns:1fr;gap:3rem;}
+  .about-imgs{height:420px;}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:240px 240px 240px;}
+  .g-item.tall{grid-row:span 1;}
+  .ft-top{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .nav-ul,.nav-cta{display:none;}
+  .hbg{display:flex;}
+  .h-rate{display:none;}
+  .trust-row{flex-wrap:wrap;}
+  .t-item{flex:0 0 50%;border-bottom:1px solid rgba(255,255,255,.08);}
+  .srv-grid{grid-template-columns:1fr;}
+  .testi-grid{grid-template-columns:1fr;}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;}
+  .g-item,.g-item.tall{height:200px;grid-row:auto;}
+  .ft-top{grid-template-columns:1fr;}
+  .ft-bot{flex-direction:column;text-align:center;}
+  .p-row{flex-direction:column;align-items:flex-start;gap:8px;}
+  .cta-strip{flex-direction:column;align-items:center;}
+}
+@media(max-width:480px){
+  .h-btns{flex-direction:column;align-items:center;}
+  .gal-grid{grid-template-columns:1fr;}
+  .g-item,.g-item.tall{height:220px;grid-row:auto;}
+  .t-item{flex:0 0 100%;}
+  .proc-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- Float Book -->
+<a href="tel:09030674441" class="float-btn"><div class="pulse"></div>Book Now</a>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#gallery" onclick="closeMob()">Gallery</a>
+  <a href="#testimonials" onclick="closeMob()">Reviews</a>
+  <a href="#pricing" onclick="closeMob()">Pricing</a>
+  <a href="tel:09030674441">📞 090306 74441</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="logo">HAIR<span>Max</span></a>
+  <ul class="nav-ul">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <a href="tel:09030674441" class="nav-cta">Book Now</a>
+  <div class="hbg" id="hbg"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-ov"></div>
+  <div class="hero-box">
+    <div class="h-badge">Hyderabad's Premium Unisex Salon</div>
+    <h1 class="h-title">
+      <em>Transform Your</em>
+      <span class="big">Look &amp; Feel</span>
+    </h1>
+    <p class="h-sub">Expert stylists. Luxury experience. Results that speak for themselves. Walk in, walk out transformed.</p>
+    <div class="h-btns">
+      <a href="tel:09030674441" class="btn-p">📞 Book Appointment</a>
+      <a href="#services" class="btn-s">Explore Services</a>
+    </div>
+  </div>
+  <div class="h-rate">
+    <div class="rn">4.7</div>
+    <div class="rs">★★★★★</div>
+    <div class="rl">577+ Google Reviews</div>
+  </div>
+  <div class="h-scroll"><span>Scroll</span><div class="sc-line"></div></div>
+</section>
+
+<!-- TRUST BAR -->
+<section id="trust" style="padding:0;">
+  <div class="trust-row">
+    <div class="t-item"><span class="t-icon">⭐</span><span class="t-num" data-val="4.7" data-fl="1">4.7</span><span class="t-lbl">Google Rating</span></div>
+    <div class="t-item"><span class="t-icon">💬</span><span class="t-num" data-val="577">577+</span><span class="t-lbl">Happy Reviews</span></div>
+    <div class="t-item"><span class="t-icon">✂️</span><span class="t-num" data-val="5000">5000+</span><span class="t-lbl">Styles Done</span></div>
+    <div class="t-item"><span class="t-icon">🏆</span><span class="t-num">5+</span><span class="t-lbl">Years of Excellence</span></div>
+    <div class="t-item"><span class="t-icon">👨‍🎨</span><span class="t-num">Unisex</span><span class="t-lbl">For Everyone</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="srv-hd sr">
+    <div class="s-tag">What We Offer</div>
+    <h2 class="s-title">Crafted Services, <em>Exceptional Results</em></h2>
+    <p class="s-sub">Every service is a ritual — from precision cuts to transformative colour, done with artistry.</p>
+  </div>
+  <div class="srv-grid">
+    <div class="srv-card sr"><div class="srv-icon">✂️</div><div class="srv-name">Haircut & Styling</div><p class="srv-desc">Precision cuts tailored to your face shape, lifestyle, and personality. Men's, women's and kids' styles by master stylists.</p><div class="srv-price">₹150 onwards</div></div>
+    <div class="srv-card sr"><div class="srv-icon">🎨</div><div class="srv-name">Hair Colour</div><p class="srv-desc">Global colour, highlights, balayage, ombre — expert colour correction and vibrancy using premium products.</p><div class="srv-price">₹800 onwards</div></div>
+    <div class="srv-card sr"><div class="srv-icon">💆</div><div class="srv-name">Head Massage</div><p class="srv-desc">Deeply relaxing scalp and head massage that relieves stress, boosts circulation, and conditions your hair naturally.</p><div class="srv-price">₹200 onwards</div></div>
+    <div class="srv-card sr"><div class="srv-icon">🧔</div><div class="srv-name">Beard Grooming</div><p class="srv-desc">Expert beard trim, shaping, and styling. From clean fades to sculpted styles — precision in every stroke.</p><div class="srv-price">₹100 onwards</div></div>
+    <div class="srv-card sr"><div class="srv-icon">✨</div><div class="srv-name">Keratin Treatment</div><p class="srv-desc">Frizz-free, silky smooth results with professional keratin smoothing. Lasting results for up to 3 months.</p><div class="srv-price">₹2500 onwards</div></div>
+    <div class="srv-card sr"><div class="srv-icon">🌿</div><div class="srv-name">Hair Spa</div><p class="srv-desc">Nourishing deep-conditioning treatment that revives dull, damaged hair. Shine, softness, and health — restored.</p><div class="srv-price">₹500 onwards</div></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-imgs sr">
+      <img class="a-main" src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=800&q=85" alt="Salon interior">
+      <img class="a-float" src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&q=85" alt="Stylist at work">
+      <div class="a-badge"><span class="a-badge-num">5★</span><span class="a-badge-txt">Rated on Google</span></div>
+    </div>
+    <div class="sr">
+      <div class="s-tag">Our Story</div>
+      <h2 class="s-title">More Than a Salon —<br><em>A Sanctuary</em></h2>
+      <p class="s-sub" style="max-width:100%;margin-top:1rem;">HAIR Max was built on one belief: everyone deserves to feel exceptional. Nestled in Madhapur, Hyderabad, we blend artistry with warmth — creating a space where every visit feels personal.</p>
+      <div class="a-feats">
+        <div class="a-feat"><div class="a-feat-ico">🎯</div><div><h4>Personalised Consultation</h4><p>Mr. Sandeep and our team understand your vision — and make it even better than you imagined.</p></div></div>
+        <div class="a-feat"><div class="a-feat-ico">💎</div><div><h4>Premium Products Only</h4><p>We use only certified, high-quality professional products for every single service.</p></div></div>
+        <div class="a-feat"><div class="a-feat-ico">🤝</div><div><h4>Best Prices in the Area</h4><p>Premium results at prices that are genuinely the best in Madhapur — every time.</p></div></div>
+      </div>
+      <div style="margin-top:2.4rem;"><a href="tel:09030674441" class="btn-p">Book Your Visit</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="s-tag sr" style="justify-content:center;">Our Approach</div>
+  <h2 class="s-title sr" style="text-align:center;margin:0 auto 1rem;">The HAIR Max <em style="color:var(--dusty)">Experience</em></h2>
+  <p class="s-sub sr" style="text-align:center;margin:0 auto 4rem;color:rgba(255,255,255,.55);">Four simple steps from walk-in to wow.</p>
+  <div class="proc-grid">
+    <div class="p-step sr"><span class="p-num">01</span><div class="p-icon">📞</div><div class="p-ttl">Book or Walk-in</div><p class="p-desc">Call us or simply walk in. We welcome you warmly with no long wait.</p></div>
+    <div class="p-step sr"><span class="p-num">02</span><div class="p-icon">💬</div><div class="p-ttl">Consultation</div><p class="p-desc">Your stylist listens carefully and understands your preferences perfectly.</p></div>
+    <div class="p-step sr"><span class="p-num">03</span><div class="p-icon">✨</div><div class="p-ttl">Expert Service</div><p class="p-desc">Skilled hands, premium products, and genuine care — every time.</p></div>
+    <div class="p-step sr"><span class="p-num">04</span><div class="p-icon">🪞</div><div class="p-ttl">Walk Out Glowing</div><p class="p-desc">Leave looking and feeling your absolute best. Our promise — always delivered.</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gal-hd sr">
+    <div class="s-tag">Our Work</div>
+    <h2 class="s-title">The Art of <em>Transformation</em></h2>
+  </div>
+  <div class="gal-grid">
+    <!-- Item 1: spans 2 rows (tall) -->
+    <div class="g-item tall">
+      <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=900&q=85"
+           onerror="this.onerror=null;this.src='https://picsum.photos/seed/salon1/900/600'"
+           alt="Hair Styling">
+      <div class="g-ov"><span class="g-lbl">Hair Styling</span></div>
+    </div>
+    <div class="g-item" id="gBeard">
+      <img src="https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=800"
+           onerror="this.style.display='none';document.getElementById('gBeard').classList.add('g-fallback')"
+           alt="Beard Grooming">
+      <div class="g-ov"><span class="g-lbl">Beard Grooming</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=85"
+           onerror="this.onerror=null;this.src='https://picsum.photos/seed/cut1/800/400'"
+           alt="Men's Cut">
+      <div class="g-ov"><span class="g-lbl">Men's Cut</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=85"
+           onerror="this.onerror=null;this.src='https://picsum.photos/seed/colour1/800/400'"
+           alt="Hair Colour">
+      <div class="g-ov"><span class="g-lbl">Hair Colour</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=85"
+           onerror="this.onerror=null;this.src='https://picsum.photos/seed/salon2/900/400'"
+           alt="Salon Ambience">
+      <div class="g-ov"><span class="g-lbl">Salon Ambience</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testi-hd sr">
+    <div class="s-tag">What Clients Say</div>
+    <h2 class="s-title">Real People, <em>Real Results</em></h2>
+    <p class="s-sub" style="margin:0 auto;">577 reviews and counting. Here's why Madhapur trusts HAIR Max.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="t-card sr"><div class="t-stars">★★★★★</div><p class="t-txt">"Got my haircut done by Mr Sandeep and I must say — he did a fantastic job! Very professional, understood exactly what I wanted, and gave me a clean, stylish look that suited my face shape perfectly."</p><div class="t-auth"><div class="t-av">R</div><div><div class="t-name">Ravi Appana</div><div class="t-since">Google Review · 2 months ago</div></div></div></div>
+    <div class="t-card sr"><div class="t-stars">★★★★★</div><p class="t-txt">"Sandeep is so talented. I showed him a picture of what I wanted and he didn't just copy it — he made it look even better. You can really trust him with your hair."</p><div class="t-auth"><div class="t-av">R</div><div><div class="t-name">Rakesh Pal</div><div class="t-since">Google Review · 2 months ago</div></div></div></div>
+    <div class="t-card sr"><div class="t-stars">★★★★★</div><p class="t-txt">"Mr. Sandeep was very patient and took all my requirements into consideration. He explained clearly how he was going to cut my hair — I walked out looking fantastic!"</p><div class="t-auth"><div class="t-av">D</div><div><div class="t-name">Dhaval Ghosalkar</div><div class="t-since">Google Review · 1 year ago</div></div></div></div>
+    <div class="t-card sr"><div class="t-stars">★★★★★</div><p class="t-txt">"Must visit place with the best prices from the market and excellent service. The staff is very good and prices are so reasonable — I keep coming back every time."</p><div class="t-auth"><div class="t-av">A</div><div><div class="t-name">Anand Kumar</div><div class="t-since">Google Review · 6 months ago</div></div></div></div>
+    <div class="t-card sr"><div class="t-stars">★★★★★</div><p class="t-txt">"From the past one year I am a regular customer and my hair stylist is Sandeep. The service is always top-notch. Highly recommended to everyone in Madhapur."</p><div class="t-auth"><div class="t-av">S</div><div><div class="t-name">Suresh Varma</div><div class="t-since">Google Review · 3 months ago</div></div></div></div>
+    <div class="t-card sr"><div class="t-stars">★★★★★</div><p class="t-txt">"Polite staff, cozy atmosphere, very skilled stylists. The head massage here is absolutely divine. This has become my go-to salon in all of Hyderabad."</p><div class="t-auth"><div class="t-av">P</div><div><div class="t-name">Priya Nair</div><div class="t-since">Google Review · 4 months ago</div></div></div></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="price-hd sr">
+    <div class="s-tag">Transparent Pricing</div>
+    <h2 class="s-title">Premium Quality, <em>Best Prices</em></h2>
+    <p class="s-sub" style="margin:0 auto;">No hidden charges. No surprises. Just honest, exceptional value.</p>
+  </div>
+  <div class="sr">
+    <div class="p-tabs">
+      <button class="p-tab on" onclick="switchTab('men',this)">Men</button>
+      <button class="p-tab" onclick="switchTab('women',this)">Women</button>
+      <button class="p-tab" onclick="switchTab('treats',this)">Treatments</button>
+    </div>
+    <div class="p-body on" id="tab-men">
+      <div class="p-list">
+        <div class="p-row"><div><div class="p-rname">Haircut</div><div class="p-rdesc">Classic & contemporary styles</div></div><div class="p-rprice">₹150 <span>/ session</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Haircut + Beard</div><div class="p-rdesc">Full grooming combo</div></div><div class="p-rprice">₹220 <span>/ session</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Beard Trim & Shape</div><div class="p-rdesc">Precision beard grooming</div></div><div class="p-rprice">₹100 <span>/ session</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Head Massage</div><div class="p-rdesc">Deep scalp relaxation</div></div><div class="p-rprice">₹200 <span>/ session</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Hair Colour (Men)</div><div class="p-rdesc">Global colour application</div></div><div class="p-rprice">₹800 <span>onwards</span></div></div>
+      </div>
+    </div>
+    <div class="p-body" id="tab-women">
+      <div class="p-list">
+        <div class="p-row"><div><div class="p-rname">Women's Haircut</div><div class="p-rdesc">Cut, wash & blowdry</div></div><div class="p-rprice">₹350 <span>/ session</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Hair Colour (Global)</div><div class="p-rdesc">Full coverage colour</div></div><div class="p-rprice">₹1200 <span>onwards</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Highlights / Balayage</div><div class="p-rdesc">Partial or full highlights</div></div><div class="p-rprice">₹1800 <span>onwards</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Hair Spa</div><div class="p-rdesc">Deep nourishing treatment</div></div><div class="p-rprice">₹500 <span>onwards</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Blowdry & Styling</div><div class="p-rdesc">Event-ready styling</div></div><div class="p-rprice">₹400 <span>/ session</span></div></div>
+      </div>
+    </div>
+    <div class="p-body" id="tab-treats">
+      <div class="p-list">
+        <div class="p-row"><div><div class="p-rname">Keratin Treatment</div><div class="p-rdesc">Frizz-free smooth results — 3 months</div></div><div class="p-rprice">₹2500 <span>onwards</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Smoothening</div><div class="p-rdesc">Semi-permanent hair straightening</div></div><div class="p-rprice">₹3000 <span>onwards</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Hair Spa (Intensive)</div><div class="p-rdesc">Protein + moisture treatment</div></div><div class="p-rprice">₹800 <span>onwards</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Scalp Treatment</div><div class="p-rdesc">Anti-dandruff & nourishment</div></div><div class="p-rprice">₹600 <span>/ session</span></div></div>
+        <div class="p-row"><div><div class="p-rname">Olaplex Treatment</div><div class="p-rdesc">Bond repair for damaged hair</div></div><div class="p-rprice">₹1500 <span>onwards</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="faq-hd sr">
+    <div class="s-tag">FAQ</div>
+    <h2 class="s-title">Questions <em>Answered</em></h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item sr" onclick="toggleFaq(this)"><div class="faq-q"><span class="faq-qt">Do I need to book an appointment in advance?</span><div class="faq-ic">+</div></div><div class="faq-a">Walk-ins are always welcome at HAIR Max! However, to avoid any wait, we recommend calling ahead — especially on weekends or for longer services like colour or keratin. You can reach us at 090306 74441.</div></div>
+    <div class="faq-item sr" onclick="toggleFaq(this)"><div class="faq-q"><span class="faq-qt">What products do you use?</span><div class="faq-ic">+</div></div><div class="faq-a">We use only certified professional-grade products across all our services. For colour treatments, we work with premium brands that ensure long-lasting, vibrant, and hair-healthy results.</div></div>
+    <div class="faq-item sr" onclick="toggleFaq(this)"><div class="faq-q"><span class="faq-qt">Where exactly is HAIR Max located?</span><div class="faq-ic">+</div></div><div class="faq-a">Plot No.5, Survey No.36, First Floor, Above Yadav's Bakery, Opposite SBI Bank, Road No.48, Megha Hills, Sri Sai Nagar, Madhapur, Hyderabad – 500081. Easy to find — right above the well-known Yadav's Bakery.</div></div>
+    <div class="faq-item sr" onclick="toggleFaq(this)"><div class="faq-q"><span class="faq-qt">What are your working hours?</span><div class="faq-ic">+</div></div><div class="faq-a">HAIR Max is open every day of the week from morning until 11 PM, giving you the flexibility to visit after work or school. Check our Google listing for specific daily timings.</div></div>
+    <div class="faq-item sr" onclick="toggleFaq(this)"><div class="faq-q"><span class="faq-qt">Is HAIR Max suitable for women as well?</span><div class="faq-ic">+</div></div><div class="faq-a">Absolutely! HAIR Max is a fully equipped unisex salon. We offer the complete range of women's services including haircuts, colour, highlights, balayage, keratin, hair spa, and styling.</div></div>
+    <div class="faq-item sr" onclick="toggleFaq(this)"><div class="faq-q"><span class="faq-qt">How long does a keratin or smoothening treatment take?</span><div class="faq-ic">+</div></div><div class="faq-a">Depending on your hair length and thickness, keratin treatments typically take 2.5 to 4 hours. We recommend booking an appointment in advance so we can dedicate the right time for best results.</div></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-c cta-c1"></div><div class="cta-c cta-c2"></div><div class="cta-c cta-c3"></div>
+  <div class="s-tag sr" style="justify-content:center;">Ready?</div>
+  <h2 class="s-title sr" style="color:#fff;max-width:600px;margin:0 auto 1rem;">Your Best Look is <em style="color:var(--dusty)">One Call Away</em></h2>
+  <p class="s-sub sr" style="color:rgba(255,255,255,.6);margin:0 auto 2.8rem;">Don't wait for a special occasion. Come in today and discover what it feels like to truly love your look.</p>
+  <div class="cta-btns sr">
+    <a href="tel:09030674441" class="btn-cw">📞 Call: 090306 74441</a>
+    <a href="https://maps.google.com/?q=HAIR+Max+Unisex+Salon+Madhapur" target="_blank" class="btn-cg">📍 Get Directions</a>
+  </div>
+  <div class="cta-strip sr">
+    <a href="tel:09030674441" class="cta-ci">📞 090306 74441</a>
+    <span class="cta-ci">📍 Madhapur, Hyderabad</span>
+    <span class="cta-ci">🕐 Open till 11 PM daily</span>
+    <span class="cta-ci">⭐ 4.7 on Google Maps</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <a href="#" class="ft-logo">HAIR<span>Max</span></a>
+      <p>Hyderabad's most trusted premium unisex salon. Everyone deserves to feel extraordinary — every single visit.</p>
+      <div class="ft-socs">
+        <a href="#" class="ft-soc">📸</a>
+        <a href="#" class="ft-soc">📘</a>
+        <a href="https://maps.google.com/?q=HAIR+Max+Unisex+Salon+Madhapur" target="_blank" class="ft-soc">🗺️</a>
+        <a href="tel:09030674441" class="ft-soc">📞</a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul class="ft-links">
+        <li><a href="#services">Haircut & Styling</a></li>
+        <li><a href="#services">Hair Colour</a></li>
+        <li><a href="#services">Beard Grooming</a></li>
+        <li><a href="#services">Head Massage</a></li>
+        <li><a href="#services">Keratin Treatment</a></li>
+        <li><a href="#services">Hair Spa</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Navigate</h4>
+      <ul class="ft-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Visit Us</h4>
+      <div class="ft-ct">
+        <div class="ft-ci"><span class="ft-ico">📍</span><span class="ft-ctxt">Plot No.5, Survey No.36, 1st Floor, Above Yadav's Bakery, Opp. SBI Bank, Road No.48, Megha Hills, Madhapur, Hyderabad – 500081</span></div>
+        <div class="ft-ci"><span class="ft-ico">📞</span><a href="tel:09030674441" style="color:var(--blush);text-decoration:none;" class="ft-ctxt">090306 74441</a></div>
+        <div class="ft-ci"><span class="ft-ico">⭐</span><span class="ft-ctxt">4.7 Rating · 577+ Reviews on Google</span></div>
+      </div>
+      <div class="ft-hrs"><p>Working Hours</p><span>Mon – Sun: Open till 11:00 PM</span></div>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>© 2025 HAIR Max Unisex Salon. All rights reserved. | Madhapur, Hyderabad</p>
+    <a href="https://maps.google.com/?q=HAIR+Max+Unisex+Salon+Madhapur" target="_blank" class="ft-gr"><span class="ft-grs">★★★★★</span> 4.7 on Google Maps</a>
+  </div>
+</footer>
+
+<script>
+// NAV SCROLL
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>60));
+
+// HERO BG
+document.getElementById('hero').classList.add('go');
+
+// HAMBURGER
+document.getElementById('hbg').onclick=()=>document.getElementById('mobMenu').classList.add('open');
+document.getElementById('mobClose').onclick=()=>document.getElementById('mobMenu').classList.remove('open');
+function closeMob(){document.getElementById('mobMenu').classList.remove('open');}
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+
+// SCROLL REVEAL
+// Strategy: mark all .sr elements; use IntersectionObserver to add .in
+// Fallback: after 800ms make everything visible so nothing stays hidden
+const srAll=document.querySelectorAll('.sr');
+
+function revealAll(){srAll.forEach(el=>el.classList.add('in'));}
+
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');});
+  },{threshold:0.06,rootMargin:'0px 0px -30px 0px'});
+  srAll.forEach(el=>io.observe(el));
+  // Hard fallback: if page doesn't scroll (short screen / full page shown) reveal all
+  setTimeout(revealAll,900);
+} else {
+  revealAll();
+}
+
+// PRICING TABS
+function switchTab(id,btn){
+  document.querySelectorAll('.p-body').forEach(b=>b.classList.remove('on'));
+  document.querySelectorAll('.p-tab').forEach(b=>b.classList.remove('on'));
+  document.getElementById('tab-'+id).classList.add('on');
+  btn.classList.add('on');
+}
+
+// FAQ ACCORDION
+function toggleFaq(item){
+  const isOn=item.classList.contains('on');
+  document.querySelectorAll('.faq-item').forEach(f=>f.classList.remove('on'));
+  if(!isOn)item.classList.add('on');
+}
+
+// GALLERY IMAGE FALLBACKS — verified working backup URLs
+const galFallbacks = {
+  'Beard Grooming': 'https://images.pexels.com/photos/2076596/pexels-photo-2076596.jpeg?auto=compress&cs=tinysrgb&w=800',
+  'Men\'s Cut':     'https://images.pexels.com/photos/897262/pexels-photo-897262.jpeg?auto=compress&cs=tinysrgb&w=800',
+  'Hair Styling':   'https://images.unsplash.com/photo-1519699778-5817e7fc8b0a?w=900&q=85',
+  'Hair Colour':    'https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=800&q=85',
+  'Salon Ambience': 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=900&q=85'
+};
+document.querySelectorAll('.g-item img').forEach(img => {
+  img.addEventListener('error', function() {
+    const alt = this.getAttribute('alt');
+    const fallback = galFallbacks[alt];
+    if (fallback && this.src !== fallback) {
+      this.src = fallback;
+    }
+  });
+});
+function countUp(el,end,dur,isFloat){
+  let v=0,step=end/(dur/16);
+  const t=setInterval(()=>{
+    v+=step;
+    if(v>=end){v=end;clearInterval(t);}
+    el.textContent=isFloat?v.toFixed(1):Math.floor(v)+(end>=100?'+':'');
+  },16);
+}
+const trustEl=document.getElementById('trust');
+if(trustEl){
+  let counted=false;
+  new IntersectionObserver(([e])=>{
+    if(e.isIntersecting&&!counted){
+      counted=true;
+      document.querySelectorAll('.t-num[data-val]').forEach(n=>{
+        const v=parseFloat(n.dataset.val),fl=!!n.dataset.fl;
+        n.textContent=fl?'0.0':'0+';
+        countUp(n,v,1200,fl);
+      });
+    }
+  },{threshold:.4}).observe(trustEl);
+}
+</script>
+</body>
+</html>
